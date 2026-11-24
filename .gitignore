@@ -1,0 +1,13 @@
+# Copias de seguridad automáticas de Blender
+*.blend1
+*.blend2
+*.blend@
+
+# Caché y archivos temporales
+__pycache__/
+*.tmp
+blendcache_*/
+
+# Sistema
+.DS_Store
+Thumbs.db
