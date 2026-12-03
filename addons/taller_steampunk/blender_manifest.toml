@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+
+id = "taller_steampunk"
+version = "1.4.0"
+name = "Taller Steampunk"
+tagline = "Tuberias, engranajes, piezas y materiales steampunk editables"
+maintainer = "zexu"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Add Mesh", "Add Curve", "Material"]

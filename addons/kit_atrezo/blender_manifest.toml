@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+id = "kit_atrezo"
+version = "1.0.0"
+name = "Kit de Atrezo"
+tagline = "Piezas sueltas: lamparas con luz, velas y detalles"
+maintainer = "zexu"
+type = "add-on"
+
+blender_version_min = "5.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Add Mesh", "Lighting"]
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/*.zip"]
