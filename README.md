@@ -2,6 +2,10 @@
 
 Mis proyectos de modelado 3D y las herramientas que me hago para ellos.
 
+![Tres engranajes de latón, acero y cobre que giran encajados, con una tubería con bridas detrás](docs/img/escena.webp)
+
+*Los engranajes y la tubería del addon, dibujados con código propio (sin Blender) con sus mismas reglas: módulo, perfil del diente y distancia entre centros. No es un render de la escena. Código en [`docs/escena/`](docs/escena/).*
+
 ## El Último Drago (`ultimo-drago/`)
 
 Escena steampunk en Blender.
